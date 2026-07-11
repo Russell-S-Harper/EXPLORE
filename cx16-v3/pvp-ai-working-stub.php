@@ -177,15 +177,15 @@ function main($llm, $controls, $versions, $substitutions) {
 							$working[$version[$key][0]] = !!$value;
 							break;
 						case 'integer':
-							$working[$version[$key][0]] = $value;						
+							$working[$version[$key][0]] = $value;
 							break;
 						case 'float09':
 							// Used for angles
-							$working[$version[$key][0]] = $value * 0.703125;				
+							$working[$version[$key][0]] = $value * 0.703125;
 							break;
 						case 'float12':
 							// Used for sin and cos
-							$working[$version[$key][0]] = $value / 4096.0;						
+							$working[$version[$key][0]] = $value / 4096.0;
 							break;
 					}
 				}
@@ -381,7 +381,7 @@ function main($llm, $controls, $versions, $substitutions) {
 							'Second place goes to the player with the highest score among the non-winners.'.PHP_EOL.
 							'If there is a tie for second place, one is chosen effectively at random.'.PHP_EOL.
 							'During training, the winner and second place go on to the next generation.'.PHP_EOL.
-							PHP_EOL.							
+							PHP_EOL.
 							'ID  WI    SC'.PHP_EOL.
 							$scores.
 							PHP_EOL;

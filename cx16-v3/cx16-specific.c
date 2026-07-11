@@ -158,7 +158,7 @@ void UpdateDisplay(void)
 		s_frame_clock = clock();
 		s_clocks_per_frame = CLOCKS_PER_SEC / (f_use_workaround? FRAMES_PER_SEC_LO: FRAMES_PER_SEC_HI);
 		s_initialized = true;
-	} 
+	}
 #ifndef REMOTE_AI
 	else {
 		do {
@@ -290,15 +290,15 @@ void GetPlayerInput(VEHICLE *player)
 					player->last_z_delta = player->z_delta;
 					break;
 				case 'd':
-					player->z_delta = (player->last_z_delta < 0)? -2: -1;	
+					player->z_delta = (player->last_z_delta < 0)? -2: -1;
 					player->last_z_delta = player->z_delta;
 					break;
 				case 'l':
-					player->a_delta = (player->last_a_delta < 0)? -2: -1;	
+					player->a_delta = (player->last_a_delta < 0)? -2: -1;
 					player->last_a_delta = player->a_delta;
 					break;
 				case 'r':
-					player->a_delta = (player->last_a_delta > 0)? 2: 1;	
+					player->a_delta = (player->last_a_delta > 0)? 2: 1;
 					player->last_a_delta = player->a_delta;
 					break;
 				case 'x':
@@ -312,7 +312,7 @@ void GetPlayerInput(VEHICLE *player)
 						player->target = PLAYER_INDEX + c - '0';
 					}
 					break;
-			}		
+			}
 		} while (c = VIA2_PRTA);
 		DefaultCallback(SCREEN_TO_FINISH);
 	}
