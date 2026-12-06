@@ -8,9 +8,9 @@
 # EXT=«target-executable-extension»
 # OUT=«target-filename-case-upper-or-lower»
 
-XCC=~/Documents/development/cc65
-FLT=~/Documents/development/FLT
-EMU=~/Documents/development/x16emu_linux-x86_64-r49
+XCC=~/Workspace/tools/cc65
+FLT=~/Workspace/projects/FLT
+EMU=~/Workspace/tools/x16emu_linux-x86_64-r49
 TGT=cx16
 EXT=prg
 OUT=upper

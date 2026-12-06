@@ -8,9 +8,9 @@
 # EXT=«target-executable-extension»
 # OUT=«target-filename-case-upper-or-lower»
 
-XCC=~/Documents/development/cc65
-FLT=~/Documents/development/FLT
-EMU=~/Documents/development/x16emu_linux-x86_64-r49
+XCC=~/Workspace/tools/cc65
+FLT=~/Workspace/projects/FLT
+EMU=~/Workspace/tools/x16emu_linux-x86_64-r49
 TGT=cx16
 EXT=prg
 OUT=upper
@@ -54,7 +54,7 @@ for C in data text pvp-ai ; do mv $(xform $C.$EXT) $EMU/ ; done
 
 # Run the emulator
 cd $EMU
-./x16emu -scale 2 -mhz 8
+#./x16emu -scale 2 -mhz 8
 #./x16emu -scale 2 -warp -prg $(xform data.$EXT) -run
 #./x16emu -scale 2 -warp -prg $(xform text.$EXT) -run
-#./x16emu -scale 2 -mhz 8 -prg $(xform pvp-ai.$EXT) -run
+./x16emu -scale 2 -mhz 8 -prg $(xform pvp-ai.$EXT) -run
